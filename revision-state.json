@@ -302,7 +302,7 @@
         "stage": 1,
         "lastSeenAt": "2026-10-05T14:58:24Z",
         "lastRevisedAt": "2026-10-05T14:58:24Z",
-        "nextReviewAt": "2026-10-11T08:00:00.000Z",
+        "nextReviewAt": "2026-10-14T08:00:00.000Z",
         "lastOutcome": "REVISED_AND_CLEAR",
         "revisionCount": 1,
         "needsWorkCount": 0
@@ -338,7 +338,7 @@
         "stage": 2,
         "lastSeenAt": "2026-10-06T07:00:00.000Z",
         "lastRevisedAt": "2026-10-06T07:00:00.000Z",
-        "nextReviewAt": "2026-10-11T08:00:00.000Z",
+        "nextReviewAt": "2026-10-14T08:00:00.000Z",
         "lastOutcome": "REVISED_AND_CLEAR",
         "revisionCount": 1,
         "needsWorkCount": 0
@@ -373,7 +373,7 @@
         "stage": 2,
         "lastSeenAt": "2026-10-07T09:30:00.000Z",
         "lastRevisedAt": "2026-10-07T09:30:00.000Z",
-        "nextReviewAt": "2026-10-11T08:00:00.000Z",
+        "nextReviewAt": "2026-10-14T08:00:00.000Z",
         "lastOutcome": "REVISED_AND_CLEAR",
         "revisionCount": 1,
         "needsWorkCount": 0
@@ -560,7 +560,7 @@
         "stage": 1,
         "lastSeenAt": "2026-10-09T10:00:00.000Z",
         "lastRevisedAt": "2026-10-09T10:00:00.000Z",
-        "nextReviewAt": "2026-10-11T08:00:00.000Z",
+        "nextReviewAt": "2026-10-14T08:00:00.000Z",
         "lastOutcome": "REVISED_AND_CLEAR",
         "revisionCount": 1,
         "needsWorkCount": 0
