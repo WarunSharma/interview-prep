@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-12T00:59:24.641Z",
+  "updatedAt": "2026-10-12T01:21:15.137Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -641,6 +641,42 @@
           "stageBefore": 0,
           "stageAfter": 3,
           "nextReviewAt": "2026-10-19T00:59:24.641Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/arrays-&-hashing/group-anagrams.js": {
+      "sourcePath": "practice/2026/dsa/arrays-&-hashing/group-anagrams.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "arrays",
+        "strings",
+        "hash-map",
+        "sorting",
+        "frequency-signature"
+      ],
+      "interviewWeight": {
+        "value": 5,
+        "source": "user-assigned",
+        "rationale": "Classic interview problem that groups words by a canonical key, contrasting sorted-string keys with O(n*k) character-count signatures.",
+        "classifiedAt": "2026-10-12T01:21:15.137Z"
+      },
+      "revision": {
+        "stage": 2,
+        "lastSeenAt": "2026-10-12T01:21:15.137Z",
+        "lastRevisedAt": "2026-10-12T01:21:15.137Z",
+        "nextReviewAt": "2026-10-15T01:21:15.137Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-12T01:21:15.137Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 2,
+          "nextReviewAt": "2026-10-15T01:21:15.137Z"
         }
       ]
     }
