@@ -353,8 +353,8 @@
         }
       ]
     },
-    "knowledge/javascript/10.higher-order-functions-and-functional-patterns.js": {
-      "sourcePath": "knowledge/javascript/10.higher-order-functions-and-functional-patterns.js",
+    "knowledge/javascript/10-higher-order-functions-and-functional-patterns.js": {
+      "sourcePath": "knowledge/javascript/10-higher-order-functions-and-functional-patterns.js",
       "sourceHash": null,
       "category": "JavaScript",
       "tags": [
