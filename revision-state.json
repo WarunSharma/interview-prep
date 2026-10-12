@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-11T09:25:28.176Z",
+  "updatedAt": "2026-10-12T00:42:59.982Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -572,6 +572,40 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-10T10:00:00.000Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/arrays-&-hashing/contains-duplicate.js": {
+      "sourcePath": "practice/2026/dsa/arrays-&-hashing/contains-duplicate.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "arrays",
+        "hash-set",
+        "duplicate-detection"
+      ],
+      "interviewWeight": {
+        "value": 2,
+        "source": "user-assigned",
+        "rationale": "Very easy warm-up problem that contrasts O(n log n) sorting with an O(n) hash-set membership check.",
+        "classifiedAt": "2026-10-12T00:42:59.982Z"
+      },
+      "revision": {
+        "stage": 3,
+        "lastSeenAt": "2026-10-12T00:42:59.982Z",
+        "lastRevisedAt": "2026-10-12T00:42:59.982Z",
+        "nextReviewAt": "2026-10-19T00:42:59.982Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-12T00:42:59.982Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 3,
+          "nextReviewAt": "2026-10-19T00:42:59.982Z"
         }
       ]
     }
