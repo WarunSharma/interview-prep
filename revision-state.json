@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-13T02:45:41.883Z",
+  "updatedAt": "2026-10-13T04:17:40.002Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -712,6 +712,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-14T02:45:41.883Z"
+        }
+      ]
+    },
+    "knowledge/javascript/11-objects-and-property-descriptors.js": {
+      "sourcePath": "knowledge/javascript/11-objects-and-property-descriptors.js",
+      "sourceHash": null,
+      "category": "JavaScript",
+      "tags": [
+        "objects",
+        "property-descriptors",
+        "defineProperty",
+        "freeze-seal",
+        "getters-setters"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Core JavaScript interview topic covering property descriptors, defineProperty, getters and setters, and immutability with freeze and seal.",
+        "classifiedAt": "2026-10-13T04:17:40.002Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-13T04:17:40.002Z",
+        "lastRevisedAt": "2026-10-13T04:17:40.002Z",
+        "nextReviewAt": "2026-10-14T04:17:40.002Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-13T04:17:40.002Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-14T04:17:40.002Z"
         }
       ]
     }
