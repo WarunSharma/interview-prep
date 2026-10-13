@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-12T01:21:15.137Z",
+  "updatedAt": "2026-10-13T02:45:41.883Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -677,6 +677,41 @@
           "stageBefore": 0,
           "stageAfter": 2,
           "nextReviewAt": "2026-10-15T01:21:15.137Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/arrays-&-hashing/product-of-array-except-self.js": {
+      "sourcePath": "practice/2026/dsa/arrays-&-hashing/product-of-array-except-self.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "arrays",
+        "prefix-product",
+        "suffix-product",
+        "space-optimization"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Classic array problem that replaces division with prefix and suffix products to reach O(n) time and O(1) extra space.",
+        "classifiedAt": "2026-10-13T02:45:41.883Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-13T02:45:41.883Z",
+        "lastRevisedAt": "2026-10-13T02:45:41.883Z",
+        "nextReviewAt": "2026-10-14T02:45:41.883Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-13T02:45:41.883Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-14T02:45:41.883Z"
         }
       ]
     }
