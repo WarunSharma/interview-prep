@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-16T12:57:47.180Z",
+  "updatedAt": "2026-10-16T17:54:02.215Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -846,6 +846,40 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-17T12:57:47.180Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/two-pointers/valid-palindrome.js": {
+      "sourcePath": "practice/2026/dsa/two-pointers/valid-palindrome.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "two-pointers",
+        "strings",
+        "palindrome"
+      ],
+      "interviewWeight": {
+        "value": 3,
+        "source": "user-assigned",
+        "rationale": "Easy but common two-pointer string problem that skips non-alphanumeric characters and compares from both ends in O(n) time and O(1) space.",
+        "classifiedAt": "2026-10-16T17:54:02.215Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-16T17:54:02.215Z",
+        "lastRevisedAt": "2026-10-16T17:54:02.215Z",
+        "nextReviewAt": "2026-10-17T17:54:02.215Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-16T17:54:02.215Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-17T17:54:02.215Z"
         }
       ]
     }
