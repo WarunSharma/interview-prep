@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-16T17:54:02.215Z",
+  "updatedAt": "2026-10-17T00:25:51.859Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -880,6 +880,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-17T17:54:02.215Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/two-pointers/3sum.js": {
+      "sourcePath": "practice/2026/dsa/two-pointers/3sum.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "two-pointers",
+        "arrays",
+        "sorting",
+        "duplicate-skipping"
+      ],
+      "interviewWeight": {
+        "value": 5,
+        "source": "user-assigned",
+        "rationale": "Classic interview problem that sorts the array, fixes one number, and uses two pointers with duplicate skipping to reach O(n^2) time.",
+        "classifiedAt": "2026-10-17T00:25:51.859Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-17T00:25:51.859Z",
+        "lastRevisedAt": "2026-10-17T00:25:51.859Z",
+        "nextReviewAt": "2026-10-18T00:25:51.859Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-17T00:25:51.859Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-18T00:25:51.859Z"
         }
       ]
     }
