@@ -1,7 +1,7 @@
 // https://leetcode.com/problems/coin-change
 
 // Brute force: Recursive solution
-// Time: O(n^m). Space: O(m).
+// Time: O(n^m), Space: O(m); where n = number of coins, m = amount
 var coinChange = function(coins, amount) {
     function solve(amount) {
         if (amount === 0) return 0;
