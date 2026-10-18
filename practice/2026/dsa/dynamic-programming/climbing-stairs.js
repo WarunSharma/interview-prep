@@ -1,7 +1,18 @@
 
-// https://leetcode.com/problems/climbing-stairs/description/
+// https://leetcode.com/problems/climbing-stairs/
 
-// Brute force solution
+// Brute force solution using recursion
+// Time: O(2^n). Space: O(n).
+var climbStairs = function(n) {
+    if (n === 1)
+        return 1;
+    if (n === 2)
+        return 2;
+
+    return climbStairs(n - 1) + climbStairs(n - 2);
+};
+
+// Better solution using Dynamic programming
 // Time: O(n). Space: O(n).
 var climbStairs = function(n) {
     let stairs = new Array(n + 1).fill(0);
@@ -18,7 +29,7 @@ var climbStairs = function(n) {
     return stairs[n];
 };
 
-// Optimal solution
+// Optimal solution using Dynamic programming with constant space
 // Time: O(n). Space: O(1).
 var climbStairs = function(n) {
     if (n === 1)
@@ -33,8 +44,3 @@ var climbStairs = function(n) {
 
     return third;
 };
-
-console.log(climbStairs(2));
-console.log(climbStairs(3));
-console.log(climbStairs(4));
-console.log(climbStairs(5));
