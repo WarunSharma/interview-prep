@@ -16,7 +16,7 @@ var maxProfit = function(prices) {
     return maxProfit;
 };
 
-// Optimized solution
+// Optimal solution
 // Time complexity: O(n), Space complexity: O(1)
 var maxProfit = function(prices) {
     let minPrice = Infinity;
