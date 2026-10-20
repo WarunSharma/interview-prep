@@ -2,6 +2,8 @@
 // https://leetcode.com/problems/group-anagrams
 
 // Brute force solution
+// Time complexity: O(n * k log k), Space complexity: O(n * k); 
+// where n is the number of strings and k is the maximum length of a string
 var groupAnagrams = function(strs) {
     let map = new Map();
     for(let str of strs) {
@@ -16,6 +18,7 @@ var groupAnagrams = function(strs) {
 };
 
 // Optimal solution
+// Time complexity: O(n * k), Space complexity: O(n * k);
 var groupAnagrams = function(strs) {
     let map = new Map();
     for(let str of strs) {
