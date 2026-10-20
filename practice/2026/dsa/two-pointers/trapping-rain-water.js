@@ -2,6 +2,7 @@
 // https://leetcode.com/problems/trapping-rain-water/
 
 // Brute force solution
+// Time complexity: O(n^2), Space complexity: O(1)
 var trap = function(height) {
     let totalWater = 0;
     for (let i = 0; i < height.length; i++) {
@@ -25,6 +26,7 @@ var trap = function(height) {
 };
 
 // Optimal solution
+// Time complexity: O(n), Space complexity: O(1)
 var trap = function(height) {
     let left = 0;
     let right = height.length - 1;
