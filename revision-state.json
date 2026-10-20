@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-20T18:44:23.963Z",
+  "updatedAt": "2026-10-20T19:02:51.945Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1026,6 +1026,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-21T12:41:15.121Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/trees/maximum-depth-of-binary-tree.js": {
+      "sourcePath": "practice/2026/dsa/trees/maximum-depth-of-binary-tree.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "trees",
+        "binary-tree",
+        "recursion",
+        "dfs",
+        "bfs"
+      ],
+      "interviewWeight": {
+        "value": 3,
+        "source": "user-assigned",
+        "rationale": "Foundational binary tree problem that introduces recursive DFS depth calculation and its iterative BFS level-order alternative.",
+        "classifiedAt": "2026-10-20T19:02:51.945Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-20T19:02:51.945Z",
+        "lastRevisedAt": "2026-10-20T19:02:51.945Z",
+        "nextReviewAt": "2026-10-21T19:02:51.945Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-20T19:02:51.945Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-21T19:02:51.945Z"
         }
       ]
     }
