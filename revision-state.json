@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-20T12:37:36.253Z",
+  "updatedAt": "2026-10-20T12:41:15.121Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -964,6 +964,40 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-18T00:25:51.859Z"
+        }
+      ]
+    },
+    "knowledge/system-design/frontend/frontend-system-design.md": {
+      "sourcePath": "knowledge/system-design/frontend/frontend-system-design.md",
+      "sourceHash": null,
+      "category": "System Design",
+      "tags": [
+        "frontend",
+        "system-design",
+        "architecture"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Core frontend system design notes for interviews, covering how to structure and reason about frontend architecture.",
+        "classifiedAt": "2026-10-20T12:41:15.121Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-20T12:41:15.121Z",
+        "lastRevisedAt": "2026-10-20T12:41:15.121Z",
+        "nextReviewAt": "2026-10-21T12:41:15.121Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-20T12:41:15.121Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-21T12:41:15.121Z"
         }
       ]
     }
