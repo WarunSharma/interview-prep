@@ -2,6 +2,7 @@
 // https://leetcode.com/problems/3sum
 
 // Brute force solution
+// Time complexity: O(n^3), Space complexity: O(n)
 var threeSum = function (nums) {
     let result = [];
     let set = new Set();
@@ -27,6 +28,7 @@ var threeSum = function (nums) {
 };
 
 // Another brute force solution
+// Time complexity: O(n^3), Space complexity: O(n)
 var threeSum = function (nums) {
   const result = [];
   const n = nums.length;
@@ -48,6 +50,7 @@ var threeSum = function (nums) {
 };
 
 // Optimal solution
+// Time complexity: O(n^2), Space complexity: O(n)
 var threeSum = function (nums) {
   const result = [];
   const n = nums.length;
