@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-21T01:38:17.990Z",
+  "updatedAt": "2026-10-21T01:47:45.311Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1098,6 +1098,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-22T01:38:17.990Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/trees/validate-binary-search-tree.js": {
+      "sourcePath": "practice/2026/dsa/trees/validate-binary-search-tree.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "trees",
+        "binary-search-tree",
+        "dfs",
+        "recursion",
+        "valid-range"
+      ],
+      "interviewWeight": {
+        "value": 5,
+        "source": "user-assigned",
+        "rationale": "Classic tree problem with a common pitfall: checking only parent-child order fails, so each node must be validated against min and max bounds inherited from ancestors, or via in-order traversal.",
+        "classifiedAt": "2026-10-21T01:47:45.311Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-21T01:47:45.311Z",
+        "lastRevisedAt": "2026-10-21T01:47:45.311Z",
+        "nextReviewAt": "2026-10-22T01:47:45.311Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-21T01:47:45.311Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-22T01:47:45.311Z"
         }
       ]
     }
