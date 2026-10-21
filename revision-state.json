@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-20T19:02:51.945Z",
+  "updatedAt": "2026-10-21T01:38:17.990Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1062,6 +1062,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-21T19:02:51.945Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/trees/binary-tree-level-order-traversal.js": {
+      "sourcePath": "practice/2026/dsa/trees/binary-tree-level-order-traversal.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "trees",
+        "binary-tree",
+        "bfs",
+        "queue",
+        "level-order"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Core BFS tree problem that processes nodes level by level with a queue and a per-level size snapshot, a pattern reused in many tree questions.",
+        "classifiedAt": "2026-10-21T01:38:17.990Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-21T01:38:17.990Z",
+        "lastRevisedAt": "2026-10-21T01:38:17.990Z",
+        "nextReviewAt": "2026-10-22T01:38:17.990Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-21T01:38:17.990Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-22T01:38:17.990Z"
         }
       ]
     }
