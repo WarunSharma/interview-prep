@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-21T01:47:45.311Z",
+  "updatedAt": "2026-10-22T01:05:59.149Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1134,6 +1134,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-22T01:47:45.311Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/trees/lowest-common-ancestor-of-a-binary-tree.js": {
+      "sourcePath": "practice/2026/dsa/trees/lowest-common-ancestor-of-a-binary-tree.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "trees",
+        "binary-tree",
+        "dfs",
+        "recursion",
+        "lowest-common-ancestor"
+      ],
+      "interviewWeight": {
+        "value": 5,
+        "source": "user-assigned",
+        "rationale": "Classic tree recursion problem where a post-order DFS returns the first target found, and the node that receives targets from both subtrees is the lowest common ancestor.",
+        "classifiedAt": "2026-10-22T01:05:59.149Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-22T01:05:59.149Z",
+        "lastRevisedAt": "2026-10-22T01:05:59.149Z",
+        "nextReviewAt": "2026-10-23T01:05:59.149Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-22T01:05:59.149Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-23T01:05:59.149Z"
         }
       ]
     }
