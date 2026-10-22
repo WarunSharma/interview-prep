@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-22T01:05:59.149Z",
+  "updatedAt": "2026-10-22T03:15:49.456Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1170,6 +1170,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-23T01:05:59.149Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/trees/binary-tree-maximum-path-sum.js": {
+      "sourcePath": "practice/2026/dsa/trees/binary-tree-maximum-path-sum.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "trees",
+        "binary-tree",
+        "dfs",
+        "recursion",
+        "dynamic-programming"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Hard tree problem where post-order DFS returns the best single-branch gain to the parent while a global maximum tracks the best path through each node, ignoring negative branches.",
+        "classifiedAt": "2026-10-22T03:15:49.456Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-22T03:15:49.456Z",
+        "lastRevisedAt": "2026-10-22T03:15:49.456Z",
+        "nextReviewAt": "2026-10-23T03:15:49.456Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-22T03:15:49.456Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-23T03:15:49.456Z"
         }
       ]
     }
