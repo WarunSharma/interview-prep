@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-23T00:04:52.243Z",
+  "updatedAt": "2026-10-23T09:52:27.062Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1241,6 +1241,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-24T00:04:52.243Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/binary-search/search-in-rotated-sorted-array.js": {
+      "sourcePath": "practice/2026/dsa/binary-search/search-in-rotated-sorted-array.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "binary-search",
+        "arrays",
+        "rotated-array",
+        "sorted-half"
+      ],
+      "interviewWeight": {
+        "value": 5,
+        "source": "user-assigned",
+        "rationale": "Classic binary search variant where each step identifies which half is sorted and decides whether the target lies inside it, keeping O(log n) time on a rotated array.",
+        "classifiedAt": "2026-10-23T09:52:27.062Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-23T09:52:27.062Z",
+        "lastRevisedAt": "2026-10-23T09:52:27.062Z",
+        "nextReviewAt": "2026-10-24T09:52:27.062Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-23T09:52:27.062Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-24T09:52:27.062Z"
         }
       ]
     }
