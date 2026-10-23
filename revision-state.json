@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-22T03:15:49.456Z",
+  "updatedAt": "2026-10-23T00:04:52.243Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1206,6 +1206,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-23T03:15:49.456Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/binary-search/binary-search.js": {
+      "sourcePath": "practice/2026/dsa/binary-search/binary-search.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "binary-search",
+        "arrays",
+        "sorted-array",
+        "two-pointers"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Foundational binary search problem that tests the low, high and mid loop invariant, off-by-one boundaries and overflow-safe midpoint calculation in O(log n) time.",
+        "classifiedAt": "2026-10-23T00:04:52.243Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-23T00:04:52.243Z",
+        "lastRevisedAt": "2026-10-23T00:04:52.243Z",
+        "nextReviewAt": "2026-10-24T00:04:52.243Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-23T00:04:52.243Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-24T00:04:52.243Z"
         }
       ]
     }
