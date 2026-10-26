@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-23T09:52:27.062Z",
+  "updatedAt": "2026-10-26T03:48:18.923Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1276,6 +1276,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-24T09:52:27.062Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/binary-search/find-minimum-in-rotated-sorted-array.js": {
+      "sourcePath": "practice/2026/dsa/binary-search/find-minimum-in-rotated-sorted-array.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "binary-search",
+        "arrays",
+        "rotated-array",
+        "sorted-array"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Core binary-search problem that tests rotated-array invariants, midpoint comparisons and guaranteed pointer progress in O(log n) time.",
+        "classifiedAt": "2026-10-26T03:47:03.611Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-26T03:47:03.611Z",
+        "lastRevisedAt": "2026-10-26T03:47:03.611Z",
+        "nextReviewAt": "2026-10-27T03:47:03.611Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-26T03:47:03.611Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-27T03:47:03.611Z"
         }
       ]
     }
