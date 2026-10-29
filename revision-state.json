@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-26T03:48:18.923Z",
+  "updatedAt": "2026-10-29T01:28:36.062Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1311,6 +1311,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-27T03:47:03.611Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/binary-search/koko-eating-bananas.js": {
+      "sourcePath": "practice/2026/dsa/binary-search/koko-eating-bananas.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "binary-search",
+        "arrays",
+        "greedy",
+        "answer-space"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Frequently tested binary search on the answer: find the minimum feasible eating speed using a monotonic hours-needed check.",
+        "classifiedAt": "2026-10-29T01:28:36.062Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-10-29T01:28:36.062Z",
+        "lastRevisedAt": "2026-10-29T01:28:36.062Z",
+        "nextReviewAt": "2026-10-30T01:28:36.062Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-10-29T01:28:36.062Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-10-30T01:28:36.062Z"
         }
       ]
     }
