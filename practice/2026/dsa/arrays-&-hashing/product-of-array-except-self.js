@@ -2,6 +2,7 @@
 // https://leetcode.com/problems/product-of-array-except-self/
 
 // Brute force solution
+// Time complexity: O(n^2), Space complexity: O(1) (excluding the output array)
 var productExceptSelf = function(nums) {
     const result = [];
     for (let i = 0; i < nums.length; i++) {
@@ -17,6 +18,7 @@ var productExceptSelf = function(nums) {
 }
 
 // Optimal solution
+// Time complexity: O(n), Space complexity: O(1) (excluding the output array)
 var productExceptSelf = function(nums) {
     const result = new Array(nums.length).fill(1);
     let leftProduct = 1;
