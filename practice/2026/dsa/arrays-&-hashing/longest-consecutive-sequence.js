@@ -2,6 +2,7 @@
 // https://leetcode.com/problems/longest-consecutive-sequence/
 
 // Brute force solution
+// Time complexity: O(n log n) due to sorting, Space complexity: O(1)
 var longestConsecutive = function(nums) {
     if (nums.length === 0) return 0;
     nums.sort((a, b) => a - b);
@@ -20,6 +21,13 @@ var longestConsecutive = function(nums) {
 };
 
 // Optimal solution
+// Time complexity: O(n), Space complexity: O(n) due to set
+/* 
+The idea is to use a set to store the numbers and then iterate through the set. For each number, 
+we check if it is the start of a sequence (i.e., num - 1 is not in the set). If it is, we count how 
+long the sequence is by checking for consecutive numbers (num + 1, num + 2, etc.) in the set. We keep 
+track of the maximum length of any sequence found. 
+*/
 var longestConsecutive = function(nums) {
     const set = new Set(nums);
     let maxCount = 0;
