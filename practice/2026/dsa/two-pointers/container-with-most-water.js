@@ -2,6 +2,7 @@
 // https://leetcode.com/problems/container-with-most-water/
 
 // Brute force solution
+// Time complexity: O(n^2), Space complexity: O(1)
 var maxArea = function(height) {
     let maxArea = 0;
     for (let i = 0; i < height.length; i++) {
@@ -14,6 +15,9 @@ var maxArea = function(height) {
 };
 
 // Optimal solution
+// Time complexity: O(n), Space complexity: O(1)
+// Recall: Start widest; the shorter wall limits the area. Move it inward,
+// since moving the taller wall only narrows the container without raising its limiting height.
 var maxArea = function(height) {
     let left = 0;
     let right = height.length - 1;
