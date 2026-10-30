@@ -46,15 +46,12 @@ var minWindow = function (s, t) {
   if (!s || !t || s.length < t.length) return "";
 
   const need = new Map();
+  const window = new Map();
   for (let ch of t) {
     need.set(ch, (need.get(ch) || 0) + 1);
   }
   const required = need.size;
-  const window = new Map();
-  let left = 0;
-  let leftMostIdx = 0;
-  let formed = 0;
-  let minLength = Infinity;
+  let left = 0, leftMostIdx = 0, formed = 0, minLength = Infinity;
 
   for (let right = 0; right < s.length; ++right) {
     const rightChar = s[right];

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-30T03:23:21.281Z",
+  "updatedAt": "2026-10-30T09:30:10.960Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -559,12 +559,12 @@
         "classifiedAt": "2026-10-06T07:30:00.000Z"
       },
       "revision": {
-        "stage": 3,
-        "lastSeenAt": "2026-10-10T12:37:38.670Z",
-        "lastRevisedAt": "2026-10-10T12:37:38.670Z",
-        "nextReviewAt": "2026-10-17T12:37:38.670Z",
+        "stage": 4,
+        "lastSeenAt": "2026-10-30T09:30:10.960Z",
+        "lastRevisedAt": "2026-10-30T09:30:10.960Z",
+        "nextReviewAt": "2026-11-13T09:30:10.960Z",
         "lastOutcome": "REVISED_AND_CLEAR",
-        "revisionCount": 2,
+        "revisionCount": 3,
         "needsWorkCount": 0
       },
       "history": [
@@ -581,6 +581,13 @@
           "stageBefore": 2,
           "stageAfter": 3,
           "nextReviewAt": "2026-10-17T12:37:38.670Z"
+        },
+        {
+          "reviewedAt": "2026-10-30T09:30:10.960Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 3,
+          "stageAfter": 4,
+          "nextReviewAt": "2026-11-13T09:30:10.960Z"
         }
       ]
     },
