@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-30T10:40:40.187Z",
+  "updatedAt": "2026-11-03T16:17:11.388Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1381,6 +1381,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-10-30T01:28:36.062Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/Graphs/number-of-islands.js": {
+      "sourcePath": "practice/2026/dsa/Graphs/number-of-islands.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "graphs",
+        "grid",
+        "dfs",
+        "bfs",
+        "flood-fill"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Common graph traversal problem that tests connected-component counting on a grid using DFS or BFS.",
+        "classifiedAt": "2026-10-31T02:12:32.402Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-11-03T16:17:11.388Z",
+        "lastRevisedAt": "2026-11-03T16:17:11.388Z",
+        "nextReviewAt": "2026-11-04T16:17:11.388Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-11-03T16:17:11.388Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-11-04T16:17:11.388Z"
         }
       ]
     }
