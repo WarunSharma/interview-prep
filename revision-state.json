@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-07T10:33:49.570Z",
+  "updatedAt": "2026-12-13T17:19:40.675Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1384,8 +1384,8 @@
         }
       ]
     },
-    "practice/2026/dsa/Graphs/number-of-islands.js": {
-      "sourcePath": "practice/2026/dsa/Graphs/number-of-islands.js",
+    "practice/2026/dsa/graphs/number-of-islands.js": {
+      "sourcePath": "practice/2026/dsa/graphs/number-of-islands.js",
       "sourceHash": null,
       "category": "DSA",
       "tags": [
@@ -1420,8 +1420,8 @@
         }
       ]
     },
-    "practice/2026/dsa/Graphs/clone-graph.js": {
-      "sourcePath": "practice/2026/dsa/Graphs/clone-graph.js",
+    "practice/2026/dsa/graphs/clone-graph.js": {
+      "sourcePath": "practice/2026/dsa/graphs/clone-graph.js",
       "sourceHash": null,
       "category": "DSA",
       "tags": [
@@ -1456,8 +1456,8 @@
         }
       ]
     },
-    "practice/2026/dsa/Graphs/course-schedule.js": {
-      "sourcePath": "practice/2026/dsa/Graphs/course-schedule.js",
+    "practice/2026/dsa/graphs/course-schedule.js": {
+      "sourcePath": "practice/2026/dsa/graphs/course-schedule.js",
       "sourceHash": null,
       "category": "DSA",
       "tags": [
@@ -1490,6 +1490,114 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-11-08T10:33:49.570Z"
+        }
+      ]
+    },
+    "knowledge/typescript/basics.md": {
+      "sourcePath": "knowledge/typescript/basics.md",
+      "sourceHash": null,
+      "category": "TypeScript",
+      "tags": [
+        "typescript",
+        "type-system",
+        "fundamentals",
+        "narrowing",
+        "interfaces"
+      ],
+      "interviewWeight": {
+        "value": 5,
+        "source": "user-assigned",
+        "rationale": "Foundational TypeScript concepts including inference, unions, narrowing, structural typing, and runtime erasure are common interview topics.",
+        "classifiedAt": "2026-12-13T17:19:40.675Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-13T17:19:40.675Z",
+        "lastRevisedAt": "2026-12-13T17:19:40.675Z",
+        "nextReviewAt": "2026-12-14T17:19:40.675Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-13T17:19:40.675Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-14T17:19:40.675Z"
+        }
+      ]
+    },
+    "knowledge/typescript/intermediate.md": {
+      "sourcePath": "knowledge/typescript/intermediate.md",
+      "sourceHash": null,
+      "category": "TypeScript",
+      "tags": [
+        "typescript",
+        "generics",
+        "utility-types",
+        "type-guards",
+        "discriminated-unions"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Covers practical TypeScript patterns such as generics, utility types, narrowing, and type guards that frequently appear in application code and interviews.",
+        "classifiedAt": "2026-12-13T17:19:40.675Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-13T17:19:40.675Z",
+        "lastRevisedAt": "2026-12-13T17:19:40.675Z",
+        "nextReviewAt": "2026-12-14T17:19:40.675Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-13T17:19:40.675Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-14T17:19:40.675Z"
+        }
+      ]
+    },
+    "knowledge/typescript/advanced.md": {
+      "sourcePath": "knowledge/typescript/advanced.md",
+      "sourceHash": null,
+      "category": "TypeScript",
+      "tags": [
+        "typescript",
+        "conditional-types",
+        "mapped-types",
+        "variance",
+        "branded-types"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Advanced type-system topics such as conditional and mapped types, variance, and branded types help distinguish deeper TypeScript expertise.",
+        "classifiedAt": "2026-12-13T17:19:40.675Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-13T17:19:40.675Z",
+        "lastRevisedAt": "2026-12-13T17:19:40.675Z",
+        "nextReviewAt": "2026-12-14T17:19:40.675Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-13T17:19:40.675Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-14T17:19:40.675Z"
         }
       ]
     }
