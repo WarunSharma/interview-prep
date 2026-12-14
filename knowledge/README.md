@@ -15,10 +15,13 @@ Typical areas include:
 - Low-Level Design (LLD)
 - JavaScript / React / Node.js fundamentals
 - Backend and AWS concepts
+- DevOps and cloud deployment
 
 ## Suggested Structure
 
 Organize notes by topic and then by source/chapter/concept.
+
+- [DevOps 24-day roadmap](./devops/24-day-roadmap.md)
 
 Example:
 

@@ -24,6 +24,7 @@ This repository contains:
 Long-term concepts, notes, explanations, and references.
 
 - [DSA](./knowledge/dsa/)
+- [DevOps](./knowledge/devops/)
 - [System Design](./knowledge/system-design/)
 
 ### Practice
