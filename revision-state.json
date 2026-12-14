@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T00:32:03.960Z",
+  "updatedAt": "2026-12-14T00:43:40.637Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1633,6 +1633,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-12-14T17:19:40.675Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/linked-list/reverse-linked-list.js": {
+      "sourcePath": "practice/2026/dsa/linked-list/reverse-linked-list.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "linked-list",
+        "pointers",
+        "iteration",
+        "recursion"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Foundational linked-list problem that tests pointer manipulation and compares iterative and recursive approaches.",
+        "classifiedAt": "2026-12-14T00:43:40.637Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-14T00:43:40.637Z",
+        "lastRevisedAt": "2026-12-14T00:43:40.637Z",
+        "nextReviewAt": "2026-12-15T00:43:40.637Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-14T00:43:40.637Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-15T00:43:40.637Z"
         }
       ]
     }
