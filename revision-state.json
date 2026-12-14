@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T00:43:40.637Z",
+  "updatedAt": "2026-12-14T05:26:25.551Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1525,6 +1525,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-12-15T00:32:03.960Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/linked-list/merge-two-sorted-lists.js": {
+      "sourcePath": "practice/2026/dsa/linked-list/merge-two-sorted-lists.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "linked-list",
+        "two-pointers",
+        "recursion",
+        "merge"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "A common linked-list problem that tests ordered pointer manipulation iteratively and recursively.",
+        "classifiedAt": "2026-12-14T05:26:25.551Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-14T05:26:25.551Z",
+        "lastRevisedAt": "2026-12-14T05:26:25.551Z",
+        "nextReviewAt": "2026-12-15T05:26:25.551Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-14T05:26:25.551Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-15T05:26:25.551Z"
         }
       ]
     },
