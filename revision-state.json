@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:43:21.480Z",
+  "updatedAt": "2026-12-17T08:46:14.879Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1595,6 +1595,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-12-15T05:30:12.446Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/linked-list/remove-nth-node-from-end-of-list.js": {
+      "sourcePath": "practice/2026/dsa/linked-list/remove-nth-node-from-end-of-list.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "linked-list",
+        "two-pointers",
+        "fast-and-slow-pointers",
+        "dummy-node"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Common linked-list problem that tests two-pass length counting and the one-pass two-pointer technique with a dummy node.",
+        "classifiedAt": "2026-12-17T08:46:14.879Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-17T08:46:14.879Z",
+        "lastRevisedAt": "2026-12-17T08:46:14.879Z",
+        "nextReviewAt": "2026-12-18T08:46:14.879Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-17T08:46:14.879Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-18T08:46:14.879Z"
         }
       ]
     },
