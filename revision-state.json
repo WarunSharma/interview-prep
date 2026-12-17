@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:46:14.879Z",
+  "updatedAt": "2026-12-17T08:51:03.668Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1776,23 +1776,25 @@
         }
       ]
     },
-    "knowledge/devops/24-day-roadmap.md": {
-      "sourcePath": "knowledge/devops/24-day-roadmap.md",
+    "practice/2026/devops/day-02-networking-http-dns-and-nginx": {
+      "sourcePath": "practice/2026/devops/day-02-networking-http-dns-and-nginx",
       "sourceHash": null,
       "category": "DevOps",
       "tags": [
         "devops",
-        "day-2",
+        "day-02",
         "networking",
         "http",
         "dns",
         "nginx",
-        "reverse-proxy"
+        "reverse-proxy",
+        "nginx-config",
+        "hands-on-practice"
       ],
       "interviewWeight": {
         "value": 4,
         "source": "user-assigned",
-        "rationale": "Day 2 covers core networking and web infrastructure concepts, including HTTP, DNS, TLS, reverse proxies, and Nginx.",
+        "rationale": "Day 2 practices networking, HTTP and DNS with curl/nslookup, and uses nginx.conf to serve a page and proxy requests to a Node server.",
         "classifiedAt": "2026-12-17T08:43:21.480Z"
       },
       "revision": {
@@ -1811,6 +1813,45 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-12-18T08:43:21.480Z"
+        }
+      ]
+    },
+    "practice/2026/devops/day-01-linux-and-os-fundamentals": {
+      "sourcePath": "practice/2026/devops/day-01-linux-and-os-fundamentals",
+      "sourceHash": null,
+      "category": "DevOps",
+      "tags": [
+        "devops",
+        "day-01",
+        "linux",
+        "operating-systems",
+        "process-management",
+        "environment-variables",
+        "shell",
+        "hands-on-practice"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "Day 1 practices Linux and operating-system fundamentals by inspecting permissions, starting and stopping server.js, and testing environment variables.",
+        "classifiedAt": "2026-12-17T08:48:45.038Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-17T08:48:45.038Z",
+        "lastRevisedAt": "2026-12-17T08:48:45.038Z",
+        "nextReviewAt": "2026-12-18T08:48:45.038Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-17T08:48:45.038Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-18T08:48:45.038Z"
         }
       ]
     }
