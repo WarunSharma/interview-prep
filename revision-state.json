@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T07:37:01.274Z",
+  "updatedAt": "2026-12-19T07:50:13.183Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1560,6 +1560,41 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-12-20T07:37:01.274Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/prefix-sum/subarray-sum-equals-k.js": {
+      "sourcePath": "practice/2026/dsa/prefix-sum/subarray-sum-equals-k.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "prefix-sum",
+        "arrays",
+        "hash-map",
+        "subarray-counting"
+      ],
+      "interviewWeight": {
+        "value": 5,
+        "source": "user-assigned",
+        "rationale": "A classic interview problem that combines running prefix sums and frequency counts to count target-sum subarrays in O(n), including with negative values.",
+        "classifiedAt": "2026-12-19T07:50:13.183Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-19T07:50:13.183Z",
+        "lastRevisedAt": "2026-12-19T07:50:13.183Z",
+        "nextReviewAt": "2026-12-20T07:50:13.183Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-19T07:50:13.183Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-20T07:50:13.183Z"
         }
       ]
     },
