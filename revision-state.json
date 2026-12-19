@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T07:50:13.183Z",
+  "updatedAt": "2026-12-19T08:19:51.341Z",
   "items": {
     "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js": {
       "sourcePath": "practice/2026/dsa/heap-priority-queue/kth-largest-element-in-an-array.js",
@@ -1595,6 +1595,42 @@
           "stageBefore": 0,
           "stageAfter": 1,
           "nextReviewAt": "2026-12-20T07:50:13.183Z"
+        }
+      ]
+    },
+    "practice/2026/dsa/prefix-sum/continuous-subarray-sum.js": {
+      "sourcePath": "practice/2026/dsa/prefix-sum/continuous-subarray-sum.js",
+      "sourceHash": null,
+      "category": "DSA",
+      "tags": [
+        "prefix-sum",
+        "arrays",
+        "modular-arithmetic",
+        "hash-map",
+        "subarray"
+      ],
+      "interviewWeight": {
+        "value": 4,
+        "source": "user-assigned",
+        "rationale": "A common prefix-sum problem that uses repeated modulo remainders and earliest indices to detect a qualifying subarray in O(n).",
+        "classifiedAt": "2026-12-19T08:19:51.341Z"
+      },
+      "revision": {
+        "stage": 1,
+        "lastSeenAt": "2026-12-19T08:19:51.341Z",
+        "lastRevisedAt": "2026-12-19T08:19:51.341Z",
+        "nextReviewAt": "2026-12-20T08:19:51.341Z",
+        "lastOutcome": "REVISED_AND_CLEAR",
+        "revisionCount": 1,
+        "needsWorkCount": 0
+      },
+      "history": [
+        {
+          "reviewedAt": "2026-12-19T08:19:51.341Z",
+          "outcome": "REVISED_AND_CLEAR",
+          "stageBefore": 0,
+          "stageAfter": 1,
+          "nextReviewAt": "2026-12-20T08:19:51.341Z"
         }
       ]
     },
